@@ -1,0 +1,17 @@
+# Local subscriptions, exports and credentials
+four-rules.txt
+*.yml
+*.yaml
+!/AVEE-rules.yaml
+!/.github/workflows/check.yml
+*.log
+*.bak
+*.env
+.env.*
+*.key
+*.pem
+private/
+local/
+__pycache__/
+.DS_Store
+Thumbs.db
